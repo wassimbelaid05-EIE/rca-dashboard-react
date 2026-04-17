@@ -1,0 +1,78 @@
+.app-header {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 24px;
+  background: var(--bg-base);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 41;
+  backdrop-filter: blur(12px);
+}
+
+.menu-btn {
+  width: 32px; height: 32px;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  color: var(--text-secondary);
+  font-size: 14px;
+  flex-shrink: 0;
+  transition: all 0.15s;
+}
+.menu-btn:hover { border-color: var(--amber); color: var(--amber); }
+
+.header-main { flex: 1; min-width: 0; }
+.header-equipment {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 2px;
+}
+.equip-dot { width: 6px; height: 6px; border-radius: 50%; animation: pulse-ring 2s infinite; flex-shrink: 0; }
+.equip-label { font-size: 10px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em; }
+.equip-fault {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: var(--text-dim);
+  background: var(--bg-card);
+  padding: 1px 6px;
+  border-radius: 99px;
+  letter-spacing: 0.04em;
+}
+
+.header-title {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 13px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.header-cause { font-family: var(--font-display); font-weight: 800; font-size: 15px; text-transform: capitalize; }
+.header-action { color: var(--text-muted); font-size: 11px; overflow: hidden; text-overflow: ellipsis; }
+
+.header-urgency {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 6px 14px;
+  border: 1px solid;
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+  min-width: 70px;
+}
+.urg-label { font-family: var(--font-display); font-weight: 800; font-size: 12px; letter-spacing: 0.06em; }
+.urg-sub { font-size: 8px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.06em; }
+
+.header-time {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-dim);
+  flex-shrink: 0;
+}
